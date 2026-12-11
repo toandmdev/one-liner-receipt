@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const joke = "My mum kept my first tooth, my first curl and, just in case, the receipt.";
+const joke = "My memoir was 400 pages until my lawyer read it; now it's twelve lovely pages about my childhood.";
 
 const limit = 200;
 const text = joke.trim();
